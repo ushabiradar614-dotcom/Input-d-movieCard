@@ -1,0 +1,7 @@
+
+<div class="row" *ngIf="moviesArr.length> 0">
+    <div class="col-md-4 mb-4"
+    *ngFor="let movie of moviesArr ">
+        <app-movie-card [movieobj]="movie"></app-movie-card>
+    </div>
+</div>
